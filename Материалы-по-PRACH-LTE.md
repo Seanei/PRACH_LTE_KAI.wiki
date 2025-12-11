@@ -1,0 +1,1 @@
+[TS 36.211 v10.1.0](https://www.etsi.org/deliver/etsi_ts/136200_136299/136211/10.01.00_60/ts_136211v100100p.pdf)
